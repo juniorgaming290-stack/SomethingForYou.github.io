@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gabut Web</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #0f0f0f;
+      color: white;
+      overflow: hidden;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .container {
+      text-align: center;
+      width: 100%;
+      overflow: hidden;
+    }
+
+    .scroll-text {
+      display: inline-block;
+      white-space: nowrap;
+      font-size: 2rem;
+      font-weight: bold;
+      animation: geser 12s linear infinite;
+    }
+
+    @keyframes geser {
+      from {
+        transform: translateX(100%);
+      }
+      to {
+        transform: translateX(-100%);
+      }
+    }
+
+    img {
+      width: 250px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(255,255,255,0.2);
+    }
+
+    .btn {
+      padding: 12px 20px;
+      border: none;
+      border-radius: 12px;
+      background: white;
+      color: black;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="scroll-text">
+      halo bang 😹 ini text bisa geser terus kek hidup lu yang ga jelas
+    </div>
+  </div>
+
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExM3FhNjc3dThvOW41aGN6bDg1ZTF6aDh6a3V4eHk2ZHFqOXl2d3Q4NSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3vRlT2k2L35Cnn5C/giphy.gif" alt="gif" />
+
+  <button class="btn" onclick="alert('tombolnya dipencet juga akhirnya, manusia emang ga tahan pencet tombol 💀')">
+    pencet gw
+  </button>
+
+</body>
+</html>
